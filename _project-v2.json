@@ -1070,5 +1070,21 @@
     "translation_path": "translation/ta/magesh/sutta",
     "translation_muids": "translation-ta-magesh",
     "creator_github_handle": "mageshsugu"
+  },
+  {
+    "project_uid": "tr_ms_translation_ufukcakmakci",
+    "name": "Türkçe translation Ufuk Çakmakçı",
+    "root_path": "root/pli/ms/sutta",
+    "translation_path": "translation/tr/ufukcakmakci/sutta",
+    "translation_muids": "translation-tr-ufukcakmakci",
+    "creator_github_handle": "suttacentralbilara,KalpYoluBilara"
+  },
+  {
+    "project_uid": "tr_ms_translation_cemsen",
+    "name": "Türkçe translation Cem Şen",
+    "root_path": "root/pli/ms/sutta",
+    "translation_path": "translation/tr/cemsen/sutta",
+    "translation_muids": "translation-tr-cemsen",
+    "creator_github_handle": "suttacentralbilara,KalpYoluBilara"
   }
 ]
