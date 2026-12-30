@@ -13,7 +13,7 @@
   "publication:edition": "Ausgabe ",
   "publication:publicationDate": "Datum der Publikation ",
   "publication:publisher": "Herausgeber ",
-  "publication:publicationType": "Art der Publikation ",
+  "publication:publicationType": "Publikationsform ",
   "publication:numberOfVolumes": "Anzahl der Bände ",
   "publication:textUid": "Textkennziffer (UID) ",
   "publication:source": "Quelle ",
